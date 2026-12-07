@@ -1,0 +1,21 @@
+{
+  "name": "voicecap-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Secure Node.js Express backend proxy for VoiceCap Web PWA, Android, and Capacitor clients",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "check": "node --check index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
